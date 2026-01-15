@@ -10,3 +10,6 @@ const footer = "footer added";
 console.log(footer);
 const payment = "payment added";
 console.log(payment);
+
+const upi = "upided";
+console.log(upi)
